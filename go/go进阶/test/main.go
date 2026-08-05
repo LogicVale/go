@@ -1,15 +1,11 @@
 package main
 
-import "fmt"
-
-func Add[T int | float64](a, b T) {
-	fmt.Println(a + b)
+// 两数相加
+func Add(a, b int) int {
+	return a + b
 }
 
-func main() {
-	Add(1, 2)
-	Add(2, 2.5)
-	a := 2
-	b := 10
-	Add[int](a, b)
+// 判断是否偶数
+func IsEven(n int) bool {
+	return n%2 == 0
 }
